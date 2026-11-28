@@ -5,10 +5,10 @@ I'm Tobias Gesellchen, a software developer from Germany.
 #### 👷 Check out what I'm currently working on
 
 - [gesellix/go-trmnl](https://github.com/gesellix/go-trmnl) - A self-hosted BYOS (Build Your Own Server) for the TRMNL e-ink display (today)
-- [gesellix/gio-playground](https://github.com/gesellix/gio-playground) - GioUI playgound/demo app (6 days ago)
 - [gesellix/Bose-SoundTouch](https://github.com/gesellix/Bose-SoundTouch) - Controlling and preserving Bose SoundTouch devices (6 days ago)
-- [docker-client/echo-server](https://github.com/docker-client/echo-server) -  (2 weeks ago)
+- [gesellix/gio-playground](https://github.com/gesellix/gio-playground) - GioUI playgound/demo app (6 days ago)
 - [gesellix/go-npipe](https://github.com/gesellix/go-npipe) - A Windows Named Pipe Http Echo Server (2 weeks ago)
+- [docker-client/echo-server](https://github.com/docker-client/echo-server) -  (2 weeks ago)
 - [gesellix/gio-forked](https://github.com/gesellix/gio-forked) - Temporary fork of https://git.sr.ht/~eliasnaur/gio (3 weeks ago)
 - [gesellix/gio-cmd](https://github.com/gesellix/gio-cmd) - Fork of https://git.sr.ht/~eliasnaur/gio-cmd (1 month ago)
 - [gioui/gio-x](https://github.com/gioui/gio-x) - Mirror of the Gio x repository (https://git.sr.ht/~whereswaldon/gio-x) (1 month ago)
@@ -30,16 +30,16 @@ I'm Tobias Gesellchen, a software developer from Germany.
 
 #### 🔭 Latest releases I've contributed to
 
+- [gesellix/go-npipe](https://github.com/gesellix/go-npipe) ([v2.0.202611282241](https://github.com/gesellix/go-npipe/releases/tag/v2.0.202611282241), today) - A Windows Named Pipe Http Echo Server
+- [docker-client/docker-remote-api-client](https://github.com/docker-client/docker-remote-api-client) ([v2.0.202611282238](https://github.com/docker-client/docker-remote-api-client/releases/tag/v2.0.202611282238), today) - A cross-platform splash screen for Go, based on Gio UI
+- [docker-client/docker-remote-api](https://github.com/docker-client/docker-remote-api) ([v2.0.202611282237](https://github.com/docker-client/docker-remote-api/releases/tag/v2.0.202611282237), today) - A Docker Remote API model for Java, generated from the official OpenAPI spec
+- [docker-client/docker-compose-v3](https://github.com/docker-client/docker-compose-v3) ([v2.0.202611282236](https://github.com/docker-client/docker-compose-v3/releases/tag/v2.0.202611282236), today) - Compare directories and zip/jar artifacts
+- [docker-client/docker-filesocket](https://github.com/docker-client/docker-filesocket) ([v2.0.202611282235](https://github.com/docker-client/docker-filesocket/releases/tag/v2.0.202611282235), today) - Unix domain socket and named pipe abstraction for the docker-client
+- [docker-client/docker-registry](https://github.com/docker-client/docker-registry) ([v2.0.202611282234](https://github.com/docker-client/docker-registry/releases/tag/v2.0.202611282234), today) - Compare directories and zip/jar artifacts
+- [docker-client/testutil](https://github.com/docker-client/testutil) ([v2.0.202611282233](https://github.com/docker-client/testutil/releases/tag/v2.0.202611282233), today) - Gradle Docker plugin
+- [docker-client/echo-server](https://github.com/docker-client/echo-server) ([v2.0.2-202611282232](https://github.com/docker-client/echo-server/releases/tag/v2.0.2-202611282232), today) - A Windows Named Pipe Http Echo Server
 - [gesellix/go-trmnl](https://github.com/gesellix/go-trmnl) ([v0.10.0](https://github.com/gesellix/go-trmnl/releases/tag/v0.10.0), today) - A self-hosted BYOS (Build Your Own Server) for the TRMNL e-ink display
 - [gesellix/Bose-SoundTouch](https://github.com/gesellix/Bose-SoundTouch) ([v0.140.0](https://github.com/gesellix/Bose-SoundTouch/releases/tag/v0.140.0), 1 week ago) - Controlling and preserving Bose SoundTouch devices
-- [gesellix/gioui-splash](https://github.com/gesellix/gioui-splash) ([v0.10.5](https://github.com/gesellix/gioui-splash/releases/tag/v0.10.5), 1 month ago) - A cross-platform splash screen for Go, based on Gio UI
-- [docker-client/docker-remote-api](https://github.com/docker-client/docker-remote-api) ([v2.0.202609282200](https://github.com/docker-client/docker-remote-api/releases/tag/v2.0.202609282200), 2 months ago) - A Docker Remote API model for Java, generated from the official OpenAPI spec
-- [docker-client/docker-compose-v3](https://github.com/docker-client/docker-compose-v3) ([v2.0.202609282159](https://github.com/docker-client/docker-compose-v3/releases/tag/v2.0.202609282159), 2 months ago) - Compare directories and zip/jar artifacts
-- [docker-client/docker-filesocket](https://github.com/docker-client/docker-filesocket) ([v2.0.202609282158](https://github.com/docker-client/docker-filesocket/releases/tag/v2.0.202609282158), 2 months ago) - Unix domain socket and named pipe abstraction for the docker-client
-- [docker-client/testutil](https://github.com/docker-client/testutil) ([v2.0.202609282157](https://github.com/docker-client/testutil/releases/tag/v2.0.202609282157), 2 months ago) - Gradle Docker plugin
-- [gesellix/go-npipe](https://github.com/gesellix/go-npipe) ([v2.0.202608152202](https://github.com/gesellix/go-npipe/releases/tag/v2.0.202608152202), 3 months ago) - A Windows Named Pipe Http Echo Server
-- [gesellix/gradle-docker-plugin](https://github.com/gesellix/gradle-docker-plugin) ([v2.0.202607271700](https://github.com/gesellix/gradle-docker-plugin/releases/tag/v2.0.202607271700), 4 months ago) - Gradle Docker plugin
-- [gesellix/docker-client](https://github.com/gesellix/docker-client) ([v2.0.202607271550](https://github.com/gesellix/docker-client/releases/tag/v2.0.202607271550), 4 months ago) - A Docker client for Java written in Kotlin and Groovy
 
 #### 📜 My recent blog posts
 

@@ -4,16 +4,16 @@ I'm Tobias Gesellchen, a software developer from Germany.
 
 #### 👷 Check out what I'm currently working on
 
+- [docker-client/docker-remote-api-client](https://github.com/docker-client/docker-remote-api-client) -  (today)
+- [gesellix/gradle-docker-plugin-example](https://github.com/gesellix/gradle-docker-plugin-example) - Gradle-Docker-Plugin example (today)
+- [gesellix/gio-playground](https://github.com/gesellix/gio-playground) - GioUI playgound/demo app (today)
+- [docker-client/docker-registry](https://github.com/docker-client/docker-registry) -  (today)
+- [gesellix/docker-client](https://github.com/gesellix/docker-client) - A Docker client for Java written in Kotlin and Groovy (today)
+- [gesellix/gradle-docker-plugin](https://github.com/gesellix/gradle-docker-plugin) - Gradle Docker plugin (today)
+- [gesellix/docker-client-examples](https://github.com/gesellix/docker-client-examples) -  (today)
 - [gesellix/go-npipe](https://github.com/gesellix/go-npipe) - A Windows Named Pipe Http Echo Server (1 day ago)
-- [docker-client/echo-server](https://github.com/docker-client/echo-server) -  (1 day ago)
-- [docker-client/docker-registry](https://github.com/docker-client/docker-registry) -  (1 day ago)
 - [gesellix/Bose-SoundTouch](https://github.com/gesellix/Bose-SoundTouch) - Controlling and preserving Bose SoundTouch devices (1 day ago)
-- [gesellix/docker-client](https://github.com/gesellix/docker-client) - A Docker client for Java written in Kotlin and Groovy (2 days ago)
-- [gesellix/go-trmnl](https://github.com/gesellix/go-trmnl) - A self-hosted BYOS (Build Your Own Server) for the TRMNL e-ink display (2 days ago)
-- [gesellix/gradle-docker-plugin](https://github.com/gesellix/gradle-docker-plugin) - Gradle Docker plugin (2 days ago)
-- [gesellix/gio-playground](https://github.com/gesellix/gio-playground) - GioUI playgound/demo app (1 week ago)
-- [gesellix/gio-forked](https://github.com/gesellix/gio-forked) - Temporary fork of https://git.sr.ht/~eliasnaur/gio (3 weeks ago)
-- [gesellix/gio-cmd](https://github.com/gesellix/gio-cmd) - Fork of https://git.sr.ht/~eliasnaur/gio-cmd (1 month ago)
+- [docker-client/echo-server](https://github.com/docker-client/echo-server) -  (1 day ago)
 
 #### 🌱 My latest projects
 
@@ -53,11 +53,11 @@ I'm Tobias Gesellchen, a software developer from Germany.
 
 #### 👯 Check out some of my recent followers
 
+- [elsa99058](https://github.com/elsa99058)
 - [seutech](https://github.com/seutech)
 - [vickyokrm](https://github.com/vickyokrm)
 - [eleanorbowley3-art](https://github.com/eleanorbowley3-art)
 - [TJGigs](https://github.com/TJGigs)
-- [ElectronicDegree](https://github.com/ElectronicDegree)
 
 #### 💬 Feedback
 

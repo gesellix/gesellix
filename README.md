@@ -4,16 +4,16 @@ I'm Tobias Gesellchen, a software developer from Germany.
 
 #### 👷 Check out what I'm currently working on
 
-- [gesellix/gradle-docker-plugin-example](https://github.com/gesellix/gradle-docker-plugin-example) - Gradle-Docker-Plugin example (3 days ago)
-- [gesellix/docker-client-examples](https://github.com/gesellix/docker-client-examples) -  (3 days ago)
-- [gesellix/gio-playground](https://github.com/gesellix/gio-playground) - GioUI playgound/demo app (3 days ago)
-- [docker-client/docker-registry](https://github.com/docker-client/docker-registry) -  (3 days ago)
-- [gesellix/docker-client](https://github.com/gesellix/docker-client) - A Docker client for Java written in Kotlin and Groovy (3 days ago)
-- [gesellix/gradle-docker-plugin](https://github.com/gesellix/gradle-docker-plugin) - Gradle Docker plugin (3 days ago)
-- [docker-client/docker-remote-api-client](https://github.com/docker-client/docker-remote-api-client) -  (3 days ago)
-- [gesellix/go-npipe](https://github.com/gesellix/go-npipe) - A Windows Named Pipe Http Echo Server (4 days ago)
-- [gesellix/Bose-SoundTouch](https://github.com/gesellix/Bose-SoundTouch) - Controlling and preserving Bose SoundTouch devices (4 days ago)
-- [docker-client/echo-server](https://github.com/docker-client/echo-server) -  (4 days ago)
+- [docker-client/docker-remote-api-client](https://github.com/docker-client/docker-remote-api-client) -  (1 day ago)
+- [docker-client/docker-filesocket](https://github.com/docker-client/docker-filesocket) - Unix domain socket and named pipe abstraction for the docker-client (1 day ago)
+- [gesellix/gradle-docker-plugin](https://github.com/gesellix/gradle-docker-plugin) - Gradle Docker plugin (4 days ago)
+- [docker-client/docker-registry](https://github.com/docker-client/docker-registry) -  (4 days ago)
+- [gesellix/docker-client](https://github.com/gesellix/docker-client) - A Docker client for Java written in Kotlin and Groovy (4 days ago)
+- [gesellix/gio-playground](https://github.com/gesellix/gio-playground) - GioUI playgound/demo app (4 days ago)
+- [gesellix/gradle-docker-plugin-example](https://github.com/gesellix/gradle-docker-plugin-example) - Gradle-Docker-Plugin example (4 days ago)
+- [gesellix/docker-client-examples](https://github.com/gesellix/docker-client-examples) -  (4 days ago)
+- [docker-client/echo-server](https://github.com/docker-client/echo-server) -  (5 days ago)
+- [gesellix/go-npipe](https://github.com/gesellix/go-npipe) - A Windows Named Pipe Http Echo Server (5 days ago)
 
 #### 🌱 My latest projects
 
@@ -30,20 +30,20 @@ I'm Tobias Gesellchen, a software developer from Germany.
 
 #### 🔭 Latest releases I've contributed to
 
-- [gesellix/Bose-SoundTouch](https://github.com/gesellix/Bose-SoundTouch) ([v0.141.0](https://github.com/gesellix/Bose-SoundTouch/releases/tag/v0.141.0), 4 days ago) - Controlling and preserving Bose SoundTouch devices
-- [docker-client/docker-compose-v3](https://github.com/docker-client/docker-compose-v3) ([v2.0.202611291831](https://github.com/docker-client/docker-compose-v3/releases/tag/v2.0.202611291831), 4 days ago) - 
-- [gesellix/go-npipe](https://github.com/gesellix/go-npipe) ([v2.0.202611282241](https://github.com/gesellix/go-npipe/releases/tag/v2.0.202611282241), 5 days ago) - A Windows Named Pipe Http Echo Server
-- [docker-client/docker-remote-api-client](https://github.com/docker-client/docker-remote-api-client) ([v2.0.202611282238](https://github.com/docker-client/docker-remote-api-client/releases/tag/v2.0.202611282238), 5 days ago) - 
-- [docker-client/docker-remote-api](https://github.com/docker-client/docker-remote-api) ([v2.0.202611282237](https://github.com/docker-client/docker-remote-api/releases/tag/v2.0.202611282237), 5 days ago) - A Docker Remote API model for Java, generated from the official OpenAPI spec
-- [docker-client/docker-filesocket](https://github.com/docker-client/docker-filesocket) ([v2.0.202611282235](https://github.com/docker-client/docker-filesocket/releases/tag/v2.0.202611282235), 5 days ago) - Unix domain socket and named pipe abstraction for the docker-client
-- [docker-client/docker-registry](https://github.com/docker-client/docker-registry) ([v2.0.202611282234](https://github.com/docker-client/docker-registry/releases/tag/v2.0.202611282234), 5 days ago) - 
-- [docker-client/testutil](https://github.com/docker-client/testutil) ([v2.0.202611282233](https://github.com/docker-client/testutil/releases/tag/v2.0.202611282233), 5 days ago) - 
-- [docker-client/echo-server](https://github.com/docker-client/echo-server) ([v2.0.2-202611282232](https://github.com/docker-client/echo-server/releases/tag/v2.0.2-202611282232), 5 days ago) - 
-- [gesellix/go-trmnl](https://github.com/gesellix/go-trmnl) ([v0.10.0](https://github.com/gesellix/go-trmnl/releases/tag/v0.10.0), 5 days ago) - A self-hosted BYOS (Build Your Own Server) for the TRMNL e-ink display
+- [docker-client/docker-filesocket](https://github.com/docker-client/docker-filesocket) ([v2.0.202612032315](https://github.com/docker-client/docker-filesocket/releases/tag/v2.0.202612032315), 1 day ago) - Unix domain socket and named pipe abstraction for the docker-client
+- [gesellix/Bose-SoundTouch](https://github.com/gesellix/Bose-SoundTouch) ([v0.141.0](https://github.com/gesellix/Bose-SoundTouch/releases/tag/v0.141.0), 5 days ago) - Controlling and preserving Bose SoundTouch devices
+- [docker-client/docker-compose-v3](https://github.com/docker-client/docker-compose-v3) ([v2.0.202611291831](https://github.com/docker-client/docker-compose-v3/releases/tag/v2.0.202611291831), 5 days ago) - 
+- [gesellix/go-npipe](https://github.com/gesellix/go-npipe) ([v2.0.202611282241](https://github.com/gesellix/go-npipe/releases/tag/v2.0.202611282241), 6 days ago) - A Windows Named Pipe Http Echo Server
+- [docker-client/docker-remote-api-client](https://github.com/docker-client/docker-remote-api-client) ([v2.0.202611282238](https://github.com/docker-client/docker-remote-api-client/releases/tag/v2.0.202611282238), 6 days ago) - 
+- [docker-client/docker-remote-api](https://github.com/docker-client/docker-remote-api) ([v2.0.202611282237](https://github.com/docker-client/docker-remote-api/releases/tag/v2.0.202611282237), 6 days ago) - A Docker Remote API model for Java, generated from the official OpenAPI spec
+- [docker-client/docker-registry](https://github.com/docker-client/docker-registry) ([v2.0.202611282234](https://github.com/docker-client/docker-registry/releases/tag/v2.0.202611282234), 6 days ago) - 
+- [docker-client/testutil](https://github.com/docker-client/testutil) ([v2.0.202611282233](https://github.com/docker-client/testutil/releases/tag/v2.0.202611282233), 6 days ago) - 
+- [docker-client/echo-server](https://github.com/docker-client/echo-server) ([v2.0.2-202611282232](https://github.com/docker-client/echo-server/releases/tag/v2.0.2-202611282232), 6 days ago) - 
+- [gesellix/go-trmnl](https://github.com/gesellix/go-trmnl) ([v0.10.0](https://github.com/gesellix/go-trmnl/releases/tag/v0.10.0), 6 days ago) - A self-hosted BYOS (Build Your Own Server) for the TRMNL e-ink display
 
 #### 📜 My recent blog posts
 
-- [PwdMgr: One Go Codebase for a Password Manager on Desktop, Mobile, and the Web](https://www.gesellix.net/posts/pwdmgr-one-codebase/) (3 weeks ago)
+- [PwdMgr: One Go Codebase for a Password Manager on Desktop, Mobile, and the Web](https://www.gesellix.net/posts/pwdmgr-one-codebase/) (4 weeks ago)
 - [The Multiplication Trap: Why Feedback Beats Perfection](https://www.gesellix.net/posts/success-in-iterations/) (5 months ago)
 - [AfterTouch: Keeping Bose SoundTouch Speakers Fully Featured After the Cloud Shutdown](https://www.gesellix.net/posts/aftertouch-bose-soundtouch/) (7 months ago)
 - [The Long Road to Connection Hijacking for Docker in OkHttp](https://www.gesellix.net/posts/connection-hijacking-for-docker-in-okhttp/) (1 year ago)

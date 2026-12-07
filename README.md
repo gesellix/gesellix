@@ -4,16 +4,16 @@ I'm Tobias Gesellchen, a software developer from Germany.
 
 #### 👷 Check out what I'm currently working on
 
-- [docker-client/docker-filesocket](https://github.com/docker-client/docker-filesocket) - Unix domain socket and named pipe abstraction for the docker-client (1 day ago)
+- [gesellix/Bose-SoundTouch](https://github.com/gesellix/Bose-SoundTouch) - Controlling and preserving Bose SoundTouch devices (today)
+- [gesellix/gradle-docker-plugin-example](https://github.com/gesellix/gradle-docker-plugin-example) - Gradle-Docker-Plugin example (1 day ago)
 - [gesellix/docker-client-examples](https://github.com/gesellix/docker-client-examples) -  (1 day ago)
 - [gesellix/docker-client](https://github.com/gesellix/docker-client) - A Docker client for Java (1 day ago)
-- [gesellix/gradle-docker-plugin-example](https://github.com/gesellix/gradle-docker-plugin-example) - Gradle-Docker-Plugin example (1 day ago)
 - [docker-client/docker-remote-api-client](https://github.com/docker-client/docker-remote-api-client) -  (1 day ago)
 - [gesellix/gradle-docker-plugin](https://github.com/gesellix/gradle-docker-plugin) - Gradle Docker plugin (1 day ago)
 - [docker-client/docker-registry](https://github.com/docker-client/docker-registry) -  (1 day ago)
 - [docker-client/docker-remote-api](https://github.com/docker-client/docker-remote-api) - A Docker Remote API model for Java, generated from the official OpenAPI spec (1 day ago)
+- [docker-client/docker-filesocket](https://github.com/docker-client/docker-filesocket) - Unix domain socket and named pipe abstraction for the docker-client (1 day ago)
 - [gesellix/gio-playground](https://github.com/gesellix/gio-playground) - GioUI playgound/demo app (1 week ago)
-- [gesellix/go-npipe](https://github.com/gesellix/go-npipe) - A Windows Named Pipe Http Echo Server (1 week ago)
 
 #### 🌱 My latest projects
 
@@ -30,6 +30,7 @@ I'm Tobias Gesellchen, a software developer from Germany.
 
 #### 🔭 Latest releases I've contributed to
 
+- [gesellix/Bose-SoundTouch](https://github.com/gesellix/Bose-SoundTouch) ([v0.142.0](https://github.com/gesellix/Bose-SoundTouch/releases/tag/v0.142.0), today) - Controlling and preserving Bose SoundTouch devices
 - [gesellix/docker-client](https://github.com/gesellix/docker-client) ([v2.0.202612062348](https://github.com/gesellix/docker-client/releases/tag/v2.0.202612062348), 1 day ago) - A Docker client for Java
 - [docker-client/docker-remote-api-client](https://github.com/docker-client/docker-remote-api-client) ([v2.0.202612062312](https://github.com/docker-client/docker-remote-api-client/releases/tag/v2.0.202612062312), 1 day ago) - 
 - [docker-client/docker-registry](https://github.com/docker-client/docker-registry) ([v2.0.202612062222](https://github.com/docker-client/docker-registry/releases/tag/v2.0.202612062222), 1 day ago) - 
@@ -37,7 +38,6 @@ I'm Tobias Gesellchen, a software developer from Germany.
 - [gesellix/gradle-docker-plugin](https://github.com/gesellix/gradle-docker-plugin) ([v2.0.202612062100](https://github.com/gesellix/gradle-docker-plugin/releases/tag/v2.0.202612062100), 1 day ago) - Gradle Docker plugin
 - [docker-client/echo-server](https://github.com/docker-client/echo-server) ([v2.0.202612061651](https://github.com/docker-client/echo-server/releases/tag/v2.0.202612061651), 1 day ago) - 
 - [docker-client/docker-filesocket](https://github.com/docker-client/docker-filesocket) ([v2.0.202612061116](https://github.com/docker-client/docker-filesocket/releases/tag/v2.0.202612061116), 1 day ago) - Unix domain socket and named pipe abstraction for the docker-client
-- [gesellix/Bose-SoundTouch](https://github.com/gesellix/Bose-SoundTouch) ([v0.141.0](https://github.com/gesellix/Bose-SoundTouch/releases/tag/v0.141.0), 1 week ago) - Controlling and preserving Bose SoundTouch devices
 - [docker-client/docker-compose-v3](https://github.com/docker-client/docker-compose-v3) ([v2.0.202611291831](https://github.com/docker-client/docker-compose-v3/releases/tag/v2.0.202611291831), 1 week ago) - 
 - [gesellix/go-npipe](https://github.com/gesellix/go-npipe) ([v2.0.202611282241](https://github.com/gesellix/go-npipe/releases/tag/v2.0.202611282241), 1 week ago) - A Windows Named Pipe Http Echo Server
 

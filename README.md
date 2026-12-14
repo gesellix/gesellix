@@ -4,15 +4,15 @@ I'm Tobias Gesellchen, a software developer from Germany.
 
 #### 👷 Check out what I'm currently working on
 
-- [gesellix/placet](https://github.com/gesellix/placet) - Placetne, magistra? (today)
-- [gesellix/Bose-SoundTouch](https://github.com/gesellix/Bose-SoundTouch) - Controlling and preserving Bose SoundTouch devices (2 days ago)
-- [gesellix/gio-playground](https://github.com/gesellix/gio-playground) - GioUI playgound/demo app (2 days ago)
-- [gesellix/go-trmnl](https://github.com/gesellix/go-trmnl) - A self-hosted BYOS (Build Your Own Server) for the TRMNL e-ink display (2 days ago)
-- [pact-contract-test-demo/pact-broker](https://github.com/pact-contract-test-demo/pact-broker) - Pact Broker examples (local and remote) (5 days ago)
+- [gesellix/placet](https://github.com/gesellix/placet) - Placetne, magistra? (1 day ago)
+- [gesellix/Bose-SoundTouch](https://github.com/gesellix/Bose-SoundTouch) - Controlling and preserving Bose SoundTouch devices (3 days ago)
+- [gesellix/gio-playground](https://github.com/gesellix/gio-playground) - GioUI playgound/demo app (3 days ago)
+- [gesellix/go-trmnl](https://github.com/gesellix/go-trmnl) - A self-hosted BYOS (Build Your Own Server) for the TRMNL e-ink display (3 days ago)
+- [pact-contract-test-demo/pact-broker](https://github.com/pact-contract-test-demo/pact-broker) - Pact Broker examples (local and remote) (6 days ago)
 - [gesellix/gradle-docker-plugin](https://github.com/gesellix/gradle-docker-plugin) - Gradle Docker plugin (1 week ago)
-- [gesellix/docker-client-examples](https://github.com/gesellix/docker-client-examples) -  (1 week ago)
-- [docker-client/docker-registry](https://github.com/docker-client/docker-registry) -  (1 week ago)
+- [gesellix/gradle-docker-plugin-example](https://github.com/gesellix/gradle-docker-plugin-example) - Gradle-Docker-Plugin example (1 week ago)
 - [docker-client/docker-remote-api](https://github.com/docker-client/docker-remote-api) - A Docker Remote API model for Java, generated from the official OpenAPI spec (1 week ago)
+- [docker-client/docker-registry](https://github.com/docker-client/docker-registry) -  (1 week ago)
 - [docker-client/docker-filesocket](https://github.com/docker-client/docker-filesocket) - Unix domain socket and named pipe abstraction for the docker-client (1 week ago)
 
 #### 🌱 My latest projects
@@ -30,8 +30,8 @@ I'm Tobias Gesellchen, a software developer from Germany.
 
 #### 🔭 Latest releases I've contributed to
 
-- [gesellix/placet](https://github.com/gesellix/placet) ([v0.4.0](https://github.com/gesellix/placet/releases/tag/v0.4.0), today) - Placetne, magistra?
-- [gesellix/Bose-SoundTouch](https://github.com/gesellix/Bose-SoundTouch) ([v0.143.0](https://github.com/gesellix/Bose-SoundTouch/releases/tag/v0.143.0), 3 days ago) - Controlling and preserving Bose SoundTouch devices
+- [gesellix/placet](https://github.com/gesellix/placet) ([v0.4.0](https://github.com/gesellix/placet/releases/tag/v0.4.0), 1 day ago) - Placetne, magistra?
+- [gesellix/Bose-SoundTouch](https://github.com/gesellix/Bose-SoundTouch) ([v0.143.0](https://github.com/gesellix/Bose-SoundTouch/releases/tag/v0.143.0), 4 days ago) - Controlling and preserving Bose SoundTouch devices
 - [gesellix/docker-client](https://github.com/gesellix/docker-client) ([v2.0.202612062348](https://github.com/gesellix/docker-client/releases/tag/v2.0.202612062348), 1 week ago) - A Docker client for Java
 - [docker-client/docker-remote-api-client](https://github.com/docker-client/docker-remote-api-client) ([v2.0.202612062312](https://github.com/docker-client/docker-remote-api-client/releases/tag/v2.0.202612062312), 1 week ago) - 
 - [docker-client/docker-registry](https://github.com/docker-client/docker-registry) ([v2.0.202612062222](https://github.com/docker-client/docker-registry/releases/tag/v2.0.202612062222), 1 week ago) - 

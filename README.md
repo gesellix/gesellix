@@ -4,10 +4,10 @@ I'm Tobias Gesellchen, a software developer from Germany.
 
 #### 👷 Check out what I'm currently working on
 
-- [gesellix/placet](https://github.com/gesellix/placet) - Placetne, magistra? (4 days ago)
-- [gesellix/Bose-SoundTouch](https://github.com/gesellix/Bose-SoundTouch) - Controlling and preserving Bose SoundTouch devices (6 days ago)
-- [gesellix/gio-playground](https://github.com/gesellix/gio-playground) - GioUI playgound/demo app (6 days ago)
-- [gesellix/go-trmnl](https://github.com/gesellix/go-trmnl) - A self-hosted BYOS (Build Your Own Server) for the TRMNL e-ink display (6 days ago)
+- [gesellix/placet](https://github.com/gesellix/placet) - Placetne, magistra? (5 days ago)
+- [gesellix/Bose-SoundTouch](https://github.com/gesellix/Bose-SoundTouch) - Controlling and preserving Bose SoundTouch devices (1 week ago)
+- [gesellix/gio-playground](https://github.com/gesellix/gio-playground) - GioUI playgound/demo app (1 week ago)
+- [gesellix/go-trmnl](https://github.com/gesellix/go-trmnl) - A self-hosted BYOS (Build Your Own Server) for the TRMNL e-ink display (1 week ago)
 - [pact-contract-test-demo/pact-broker](https://github.com/pact-contract-test-demo/pact-broker) - Pact Broker examples (local and remote) (1 week ago)
 - [gesellix/gradle-docker-plugin](https://github.com/gesellix/gradle-docker-plugin) - Gradle Docker plugin (1 week ago)
 - [gesellix/gradle-docker-plugin-example](https://github.com/gesellix/gradle-docker-plugin-example) - Gradle-Docker-Plugin example (1 week ago)
@@ -30,7 +30,7 @@ I'm Tobias Gesellchen, a software developer from Germany.
 
 #### 🔭 Latest releases I've contributed to
 
-- [gesellix/placet](https://github.com/gesellix/placet) ([v0.4.0](https://github.com/gesellix/placet/releases/tag/v0.4.0), 4 days ago) - Placetne, magistra?
+- [gesellix/placet](https://github.com/gesellix/placet) ([v0.4.0](https://github.com/gesellix/placet/releases/tag/v0.4.0), 5 days ago) - Placetne, magistra?
 - [gesellix/Bose-SoundTouch](https://github.com/gesellix/Bose-SoundTouch) ([v0.143.0](https://github.com/gesellix/Bose-SoundTouch/releases/tag/v0.143.0), 1 week ago) - Controlling and preserving Bose SoundTouch devices
 - [gesellix/docker-client](https://github.com/gesellix/docker-client) ([v2.0.202612062348](https://github.com/gesellix/docker-client/releases/tag/v2.0.202612062348), 1 week ago) - A Docker client for Java
 - [docker-client/docker-remote-api-client](https://github.com/docker-client/docker-remote-api-client) ([v2.0.202612062312](https://github.com/docker-client/docker-remote-api-client/releases/tag/v2.0.202612062312), 1 week ago) - 

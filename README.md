@@ -4,8 +4,8 @@ I'm Tobias Gesellchen, a software developer from Germany.
 
 #### 👷 Check out what I'm currently working on
 
+- [gesellix/placet](https://github.com/gesellix/placet) - Deliver release secrets into approved GitHub Actions runs, without storing them in GitHub (today)
 - [gesellix/Bose-SoundTouch](https://github.com/gesellix/Bose-SoundTouch) - Controlling and preserving Bose SoundTouch devices (1 day ago)
-- [gesellix/placet](https://github.com/gesellix/placet) - Deliver release secrets into approved GitHub Actions runs, without storing them in GitHub (2 days ago)
 - [gesellix/gio-playground](https://github.com/gesellix/gio-playground) - GioUI playgound/demo app (1 week ago)
 - [gesellix/go-trmnl](https://github.com/gesellix/go-trmnl) - A self-hosted BYOS (Build Your Own Server) for the TRMNL e-ink display (1 week ago)
 - [pact-contract-test-demo/pact-broker](https://github.com/pact-contract-test-demo/pact-broker) - Pact Broker examples (local and remote) (1 week ago)
@@ -30,8 +30,8 @@ I'm Tobias Gesellchen, a software developer from Germany.
 
 #### 🔭 Latest releases I've contributed to
 
+- [gesellix/placet](https://github.com/gesellix/placet) ([v0.5.1](https://github.com/gesellix/placet/releases/tag/v0.5.1), today) - Deliver release secrets into approved GitHub Actions runs, without storing them in GitHub
 - [gesellix/Bose-SoundTouch](https://github.com/gesellix/Bose-SoundTouch) ([v0.144.0](https://github.com/gesellix/Bose-SoundTouch/releases/tag/v0.144.0), 1 day ago) - Controlling and preserving Bose SoundTouch devices
-- [gesellix/placet](https://github.com/gesellix/placet) ([v0.4.0](https://github.com/gesellix/placet/releases/tag/v0.4.0), 1 week ago) - Deliver release secrets into approved GitHub Actions runs, without storing them in GitHub
 - [gesellix/docker-client](https://github.com/gesellix/docker-client) ([v2.0.202612062348](https://github.com/gesellix/docker-client/releases/tag/v2.0.202612062348), 2 weeks ago) - A Docker client for Java
 - [docker-client/docker-remote-api-client](https://github.com/docker-client/docker-remote-api-client) ([v2.0.202612062312](https://github.com/docker-client/docker-remote-api-client/releases/tag/v2.0.202612062312), 2 weeks ago) - 
 - [docker-client/docker-registry](https://github.com/docker-client/docker-registry) ([v2.0.202612062222](https://github.com/docker-client/docker-registry/releases/tag/v2.0.202612062222), 2 weeks ago) - 

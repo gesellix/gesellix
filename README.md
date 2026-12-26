@@ -4,11 +4,11 @@ I'm Tobias Gesellchen, a software developer from Germany.
 
 #### 👷 Check out what I'm currently working on
 
-- [docker-client/docker-compose-v3](https://github.com/docker-client/docker-compose-v3) -  (2 days ago)
+- [gesellix/gio-playground](https://github.com/gesellix/gio-playground) - GioUI playgound/demo app (today)
+- [gesellix/placet](https://github.com/gesellix/placet) - Deliver release secrets into approved GitHub Actions runs, without storing them in GitHub (today)
+- [gesellix/steam-artwork](https://github.com/gesellix/steam-artwork) - Add a Non-Steam App With All Artwork (today)
+- [docker-client/testutil](https://github.com/docker-client/testutil) -  (2 days ago)
 - [gesellix/go-npipe](https://github.com/gesellix/go-npipe) - A Windows Named Pipe Http Echo Server (2 days ago)
-- [gesellix/docker-client](https://github.com/gesellix/docker-client) - A Docker client for Java (2 days ago)
-- [docker-client/echo-server](https://github.com/docker-client/echo-server) -  (2 days ago)
-- [gesellix/placet](https://github.com/gesellix/placet) - Deliver release secrets into approved GitHub Actions runs, without storing them in GitHub (2 days ago)
 - [docker-client/docker-remote-api-client](https://github.com/docker-client/docker-remote-api-client) -  (2 days ago)
 - [gesellix/gradle-docker-plugin](https://github.com/gesellix/gradle-docker-plugin) - Gradle Docker plugin (2 days ago)
 - [docker-client/docker-remote-api](https://github.com/docker-client/docker-remote-api) - A Docker Remote API model for Java, generated from the official OpenAPI spec (2 days ago)
@@ -17,6 +17,7 @@ I'm Tobias Gesellchen, a software developer from Germany.
 
 #### 🌱 My latest projects
 
+- [gesellix/steam-artwork](https://github.com/gesellix/steam-artwork) - Add a Non-Steam App With All Artwork
 - [gesellix/placet](https://github.com/gesellix/placet) - Deliver release secrets into approved GitHub Actions runs, without storing them in GitHub
 - [gesellix/gio-playground](https://github.com/gesellix/gio-playground) - GioUI playgound/demo app
 - [gesellix/gio-cmd](https://github.com/gesellix/gio-cmd) - Fork of https://git.sr.ht/~eliasnaur/gio-cmd
@@ -26,11 +27,10 @@ I'm Tobias Gesellchen, a software developer from Germany.
 - [gesellix/gioui-dialog](https://github.com/gesellix/gioui-dialog) - A cross-platform dialog library for Gio UI https://gioui.org/ applications
 - [gesellix/windows-authenticode-cert-tagging](https://github.com/gesellix/windows-authenticode-cert-tagging) - Standalone certificate_tag tool from https://github.com/google/omaha/tree/main/common/certificate_tag
 - [gesellix/IDEA-353229](https://github.com/gesellix/IDEA-353229) - Example project for the IDEA-353229 issue
-- [gesellix/java-iconified](https://github.com/gesellix/java-iconified) - Demo/test for working or broken support of iconified (J)Frame
 
 #### 🔭 Latest releases I've contributed to
 
-- [gesellix/placet](https://github.com/gesellix/placet) ([v0.8.0](https://github.com/gesellix/placet/releases/tag/v0.8.0), 2 days ago) - Deliver release secrets into approved GitHub Actions runs, without storing them in GitHub
+- [gesellix/placet](https://github.com/gesellix/placet) ([v0.9.0](https://github.com/gesellix/placet/releases/tag/v0.9.0), today) - Deliver release secrets into approved GitHub Actions runs, without storing them in GitHub
 - [gesellix/Bose-SoundTouch](https://github.com/gesellix/Bose-SoundTouch) ([v0.144.0](https://github.com/gesellix/Bose-SoundTouch/releases/tag/v0.144.0), 1 week ago) - Controlling and preserving Bose SoundTouch devices
 - [gesellix/docker-client](https://github.com/gesellix/docker-client) ([v2.0.202612062348](https://github.com/gesellix/docker-client/releases/tag/v2.0.202612062348), 2 weeks ago) - A Docker client for Java
 - [docker-client/docker-remote-api-client](https://github.com/docker-client/docker-remote-api-client) ([v2.0.202612062312](https://github.com/docker-client/docker-remote-api-client/releases/tag/v2.0.202612062312), 2 weeks ago) - 

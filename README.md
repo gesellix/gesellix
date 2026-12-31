@@ -53,11 +53,11 @@ I'm Tobias Gesellchen, a software developer from Germany.
 
 #### 👯 Check out some of my recent followers
 
+- [kyleg80](https://github.com/kyleg80)
 - [sander1095](https://github.com/sander1095)
 - [seutech](https://github.com/seutech)
 - [vickyokrm](https://github.com/vickyokrm)
 - [eleanorbowley3-art](https://github.com/eleanorbowley3-art)
-- [TJGigs](https://github.com/TJGigs)
 
 #### 💬 Feedback
 
